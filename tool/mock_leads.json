@@ -1,0 +1,12 @@
+[
+  {"id": "L-1001", "name": "Priya Sharma", "phone": "+91 98450 00001", "status": "New", "source": "WhatsApp",
+   "assigned_agent_name": "Ravi Kumar", "call_logs": []},
+  {"id": "L-1002", "name": "Rahul Verma", "phone": "9845000002", "status": "Follow-up", "source": "WhatsApp",
+   "assigned_agent_name": "Meena Iyer",
+   "call_logs": [
+     {"id": "C-1", "started_at": "2026-10-12T05:30:00Z", "duration_seconds": 214, "status": "connected", "direction": "outgoing", "agent_name": "Meena Iyer"},
+     {"id": "C-2", "started_at": "2026-10-10T09:15:00Z", "duration_seconds": 0, "status": "not_connected", "direction": "outgoing", "agent_name": "Meena Iyer"}
+   ]},
+  {"id": "L-1003", "name": "Anita Rao", "phone": "098450-00003", "status": "Interested", "source": "WhatsApp",
+   "assigned_agent_name": "Ravi Kumar", "call_logs": []}
+]
